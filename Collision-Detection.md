@@ -1,5 +1,3 @@
-# Topic "Collision detection"
-
 ## Research
 
 Collision detection is a process which determines whether a moving object with a collider has come into contact with any other colliders. (Unity Technologies, n.d.) Collision detection is used to provide information to allow interaction between objects and realism in simulations and games. It can be the collisions of an object with the environment or the collisions among multiple sets of objects(Fabrizio, 2025).
